@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/dashboard/donations/page": "/dashboard/donations",
+  "/dashboard/donors/page": "/dashboard/donors",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/reports/page": "/dashboard/reports",
+  "/dashboard/users/page": "/dashboard/users",
+  "/donor-login/page": "/donor-login",
+  "/donor-portal/page": "/donor-portal",
+  "/login/page": "/login",
+  "/page": "/",
+  "/register/page": "/register"
+}

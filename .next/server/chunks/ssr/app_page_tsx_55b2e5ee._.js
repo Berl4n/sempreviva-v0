@@ -1,0 +1,3 @@
+module.exports=[60350,a=>{"use strict";var b=a.i(87924),c=a.i(72131),d=a.i(50944),e=a.i(21937);function f(){let a=(0,d.useRouter)(),{user:f,donor:g,isLoading:h}=(0,e.useAuth)();return(0,c.useEffect)(()=>{h||(f?a.push("/dashboard"):g?a.push("/donor-portal"):a.push("/login"))},[f,g,h,a]),(0,b.jsx)("div",{className:"flex items-center justify-center min-h-screen",children:(0,b.jsxs)("div",{className:"text-center",children:[(0,b.jsx)("div",{className:"animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto"}),(0,b.jsx)("p",{className:"mt-4 text-muted-foreground",children:"Carregando..."})]})})}a.s(["default",()=>f])}];
+
+//# sourceMappingURL=app_page_tsx_55b2e5ee._.js.map

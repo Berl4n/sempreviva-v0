@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/donations/layout,_N_T_/dashboard/donations/page,_N_T_/dashboard/donations"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/donations/__PAGE__",
+    "/dashboard/donations",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}
