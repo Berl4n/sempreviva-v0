@@ -39,8 +39,6 @@ Login e controle básico de permissões
 
 🧩 Tecnologias Utilizadas
 
-(Se me disser seu stack real, atualizo com precisão)
-
 Front-end:
 
 React / Next.js 
